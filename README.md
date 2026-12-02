@@ -158,6 +158,7 @@ O projeto se relaciona com as ODS **9** (Indústria, inovação e infraestrutura
 ## 👥 Equipe
 
 - **Messias Balieiro**: [@MessiasBalieiro](https://github.com/MessiasBalieiro)
-<!-- Adicione aqui os demais integrantes do grupo -->
+- **Richard Costa**:
+- **Érick Conrado**:
 
 📧 Contato: gru.equipe.atendimento@gmail.com
